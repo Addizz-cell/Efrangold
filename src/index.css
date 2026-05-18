@@ -1,0 +1,10 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html { scroll-behavior: smooth; }
+body { font-family: "Poppins", ui-sans-serif, system-ui, sans-serif; -webkit-font-smoothing: antialiased; color: #0b2a5b; background: #ffffff; }
+
+@layer utilities {
+  .text-balance { text-wrap: balance; }
+}
